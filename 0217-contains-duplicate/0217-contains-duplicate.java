@@ -14,7 +14,6 @@ class Solution {
         */
 
         // optimized - T - O(n) / S - O(n)
-        /*
         Set<Integer> seen = new HashSet<>();
         for (int num : nums) {
             if (!seen.add(num)) {
@@ -22,9 +21,9 @@ class Solution {
             }
         }
         return false;
-        */
 
         // Two Pointer - T - O(n log n) / S - O(1)
+        /*
         Arrays.sort(nums);
         for(int i = 0; i < nums.length - 1; i++) {
             if(nums[i] ==  nums[i+1])  {
@@ -32,6 +31,6 @@ class Solution {
             }
         }
         return false;
-
+        */
     }
 }
