@@ -4,10 +4,21 @@ class Solution {
         Map<String, List<String>> map = new HashMap<>();
 
         for(String s : strs) {
-            char[] ch = s.toCharArray();
-            Arrays.sort(ch);
+           
+            // char[] ch = s.toCharArray();
+            // Arrays.sort(ch);
 
-            String key = new String(ch);
+            // String key = new String(ch);
+
+
+            // optimal approach
+            int[] freq = new int[26];
+
+            // Count character frequencies
+            for (int i = 0; i < s.length(); i++) {
+                freq[s.charAt(i) - 'a']++;
+            }
+            String key = Arrays.toString(freq);
 
             boolean exits = map.containsKey(key);
 
