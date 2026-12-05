@@ -17,6 +17,7 @@ leetcode-practice
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
@@ -27,6 +28,7 @@ leetcode-practice
 | [0049-group-anagrams](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -41,6 +43,7 @@ leetcode-practice
 | [0088-merge-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
@@ -102,4 +105,24 @@ leetcode-practice
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0204-count-primes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
