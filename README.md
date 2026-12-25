@@ -20,6 +20,7 @@ leetcode-practice
 | [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/1051-height-checker) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,6 +46,7 @@ leetcode-practice
 | [0242-valid-anagram](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/1051-height-checker) |
 ## Two Pointers
 |  |
 | ------- |
@@ -78,6 +80,7 @@ leetcode-practice
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/1051-height-checker) |
 ## Math
 |  |
 | ------- |
@@ -125,4 +128,8 @@ leetcode-practice
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
