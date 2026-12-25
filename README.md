@@ -21,6 +21,7 @@ leetcode-practice
 | [0643-maximum-average-subarray-i](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/1051-height-checker) |
+| [2418-sort-the-people](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/2418-sort-the-people) |
 ## Hash Table
 |  |
 | ------- |
@@ -30,6 +31,7 @@ leetcode-practice
 | [0217-contains-duplicate](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
+| [2418-sort-the-people](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/2418-sort-the-people) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -47,6 +49,7 @@ leetcode-practice
 | [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/1051-height-checker) |
+| [2418-sort-the-people](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/2418-sort-the-people) |
 ## Two Pointers
 |  |
 | ------- |
@@ -63,6 +66,7 @@ leetcode-practice
 | [0003-longest-substring-without-repeating-characters](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0242-valid-anagram) |
+| [2418-sort-the-people](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/2418-sort-the-people) |
 ## Sliding Window
 |  |
 | ------- |
