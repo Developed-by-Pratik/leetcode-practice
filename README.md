@@ -10,6 +10,7 @@ leetcode-practice
 | [0015-3sum](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0088-merge-sorted-array) |
@@ -35,6 +36,7 @@ leetcode-practice
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Sorting
 |  |
@@ -56,6 +58,7 @@ leetcode-practice
 | [0015-3sum](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -136,4 +139,12 @@ leetcode-practice
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/1051-height-checker) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
