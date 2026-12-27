@@ -18,6 +18,7 @@ leetcode-practice
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0204-count-primes](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -147,4 +148,8 @@ leetcode-practice
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0042-trapping-rain-water) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
