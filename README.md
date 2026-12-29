@@ -80,6 +80,7 @@ leetcode-practice
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0278-first-bad-version) |
 ## Quicksort
 |  |
 | ------- |
@@ -152,4 +153,8 @@ leetcode-practice
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0238-product-of-array-except-self) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
