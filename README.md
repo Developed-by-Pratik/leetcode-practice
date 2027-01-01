@@ -20,6 +20,7 @@ leetcode-practice
 | [0169-majority-element](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0485-max-consecutive-ones) |
@@ -35,6 +36,7 @@ leetcode-practice
 | [0049-group-anagrams](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [2418-sort-the-people](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/2418-sort-the-people) |
@@ -54,6 +56,7 @@ leetcode-practice
 | [0088-merge-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -141,6 +144,7 @@ leetcode-practice
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
@@ -170,4 +174,5 @@ leetcode-practice
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Developed-by-Pratik/leetcode-practice/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
